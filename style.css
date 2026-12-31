@@ -142,7 +142,7 @@ ul,ol{margin:0;padding:0;list-style:none}
 .hero-facts span{font-size:.85rem;color:var(--muted)}
 
 /* بطاقة المواعيد */
-.hero-visual{position:relative;display:flex;justify-content:center}
+.hero-visual{position:relative;display:flex;flex-direction:column;align-items:center}
 .slot-card{
   width:100%;max-width:400px;background:var(--card);border:1px solid var(--line);
   border-radius:24px;padding:24px;box-shadow:var(--shadow-lg);position:relative;
@@ -158,9 +158,9 @@ ul,ol{margin:0;padding:0;list-style:none}
 .chip-on{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(15,139,141,.26)}
 .slot-foot{display:flex;align-items:center;gap:8px;padding-top:16px;border-top:1px solid var(--line);color:var(--brand-dark);font-size:.88rem;font-weight:600}
 .slot-badge{
-  position:absolute;inset-block-end:-18px;inset-inline-start:clamp(0px,6vw,26px);
+  margin-block-start:14px;margin-inline-start:clamp(0px,4vw,22px);
   background:var(--sand-soft);border:1px solid #f6dcc2;border-radius:16px;
-  padding:12px 18px;display:flex;flex-direction:column;box-shadow:var(--shadow);
+  padding:12px 18px;display:inline-flex;flex-direction:column;box-shadow:var(--shadow);
 }
 .slot-badge b{font-size:.95rem;color:#8a5322}
 .slot-badge span{font-size:.78rem;color:#a8703e}
